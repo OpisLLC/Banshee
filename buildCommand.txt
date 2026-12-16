@@ -1,0 +1,7 @@
+cd "C:\Program Files (x86)\Fractal Softworks\Starsector\mods\Banshee"
+$core = "C:\Program Files (x86)\Fractal Softworks\Starsector\starsector-core"
+$cp = "$core\starfarer.api.jar;$core\log4j-1.2.9.jar;$core\lwjgl.jar;$core\lwjgl_util.jar;$core\json.jar"
+Remove-Item build -Recurse -Force -ErrorAction SilentlyContinue
+New-Item -ItemType Directory build | Out-Null
+javac --release 17 -cp $cp -d build src\banshee\*.java
+if ($LASTEXITCODE -eq 0) { jar cf jars\Banshee.jar -C build . ; jar tf jars\Banshee.jar; Get-Item jars\Banshee.jar | Select-Object LastWriteTime, Length }

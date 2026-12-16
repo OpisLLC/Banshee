@@ -1,0 +1,13 @@
+{
+    "displayName": "Standard",
+    "fluxCapacitors": 20,
+    "fluxVents": 20,
+    "goalVariant": true,
+    "hullId": "banshee_banshee",
+    "hullMods": [],
+    "permaMods": [],
+    "sMods": [],
+    "variantId": "banshee_banshee_Standard",
+    "weaponGroups": [],
+    "wings": []
+}

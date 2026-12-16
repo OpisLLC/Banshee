@@ -1,0 +1,18 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "out/vscode/bin",
+    "java.project.referencedLibraries": [
+        "C:/Program Files (x86)/Fractal Softworks/Starsector/starsector-core/starfarer.api.jar",
+        "C:/Program Files (x86)/Fractal Softworks/Starsector/starsector-core/lwjgl.jar",
+        "C:/Program Files (x86)/Fractal Softworks/Starsector/starsector-core/lwjgl_util.jar",
+        "C:/Program Files (x86)/Fractal Softworks/Starsector/starsector-core/xstream-1.4.10.jar",
+        "C:/Program Files (x86)/Fractal Softworks/Starsector/starsector-core/log4j-1.2.9.jar"
+    ],
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-17",
+            "path": "C:/Program Files/Java/jdk-17",
+            "default": true
+        }
+    ]
+}
